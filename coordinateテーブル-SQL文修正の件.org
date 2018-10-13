@@ -1,6 +1,3 @@
-SQL文をAndoridStudioでのエラー対応のため、修正いたしました。
-(coordinateテーブル)
-
 --座標テーブル作成
 CREATE TABLE coordinate
 (
