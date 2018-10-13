@@ -10,3 +10,7 @@
 #+BEGIN_SRC
 implementation 'com.google.android.gms:play-services:8.4.0'
 #+END_SRC
+***** 参考
+#+BEGIN_SRC
+https://akira-watson.com/android/fusedlocationproviderapi.html
+#+END_SRC
