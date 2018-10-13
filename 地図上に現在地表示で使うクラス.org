@@ -1,0 +1,11 @@
+* com.google.android.gms.locationがインポートできない問題
+**** 参考書籍（新しい方）で「地図上に現在地表示で使うクラス」として以下のクラスが紹介されているがインポートができないエラーになる
+    * FusedLocationProviderApi
+    * LocationListener
+* 原因
+**** play-servicesが新しすぎる？
+**** build.gradleのdependenciesに一行追加したらインポートエラーはなくなった。
+
+#+BEGIN_SRC
+implementation 'com.google.android.gms:play-services:8.4.0'
+#+END_SRC
