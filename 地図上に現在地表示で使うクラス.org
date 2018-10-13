@@ -4,6 +4,7 @@
     * LocationListener
 * 原因
 **** play-servicesが新しすぎる？
+* 対応
 **** build.gradleのdependenciesに一行追加したらインポートエラーはなくなった。
 
 #+BEGIN_SRC
