@@ -7,5 +7,5 @@
 4. `AP Log`をチェックします。
 
 
-参照先：
+参照元：
 https://www.bnbnapp.com/2017/12/logcatedittextactivity.html
